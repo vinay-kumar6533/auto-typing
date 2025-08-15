@@ -1,0 +1,42 @@
+.container
+{
+    height:500px;
+    width:800px;
+    border:2px solid green;
+    margin:auto;
+    margin-top:50px;
+}
+#text
+{
+    height:55px;
+    width:780px;
+    border:1px solid green;
+    color:green;
+    position:absolute;
+    font-size:30px;
+    padding-top:15px;
+    padding-left:20px;
+}
+.sub-cont
+{
+    margin-top:250px;
+    display:flex;
+    gap:40px;
+}
+
+#btn{
+    margin-left:190px;
+}
+.bttn
+{
+    height:40px;
+    width:100px;
+    font-size:20px;
+    border-radius:7px;
+}
+.bttn:hover{
+    background:rgb(58, 58, 197);
+    color:white;
+    border-radius:7px;
+    border:none;
+}
